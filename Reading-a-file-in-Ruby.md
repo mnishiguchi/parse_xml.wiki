@@ -19,10 +19,12 @@ xml = open("#{Dir.pwd}/test/fixtures/files/bozzuto.xml") { |io| io.read }
 # Check currently working directory.
 puts "Dir.pwd:  #{Dir.pwd}"
 
-# absolute path to the source XML file.
-filedir  = "#{Dir.pwd}/test/fixtures/files"
+# The path to the 'files' directory
+FILE_DIR = "#{Dir.pwd}/test/fixtures/files"
+
+# The absolute path to the source XML file.
 filename = "ash_a.xml"
-path     = File.join(filedir, filename)
+path     = File.join(FILE_DIR, filename)
 puts "path: #{path}"
 
 # Read that file.
