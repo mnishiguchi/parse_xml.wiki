@@ -1,0 +1,2 @@
+- [docs](http://ruby-doc.org/core-2.3.0_preview1/Hash.html#method-i-dig)
+- Retrieves the value object corresponding to the each key objects repeatedly.
