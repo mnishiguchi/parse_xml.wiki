@@ -1,23 +1,23 @@
 ## Pattern A
 
 ```
-Floorplan[]  # has id
-File[]       # has id
+Floorplan[] File[]  # Nested
+File[]              # May have other files
 ```
 
 ## Pattern B
 
 ```
-Floorplan[]  
-Slideshow[]  
-PhotoSet[]
+Floorplan[]  # has id
+File[]       # has id
 ```
 
 ## Pattern C
 
 ```
-Floorplan[] File[]  # Nested
-File[]              # May have other files
+Floorplan[]  
+Slideshow[]  
+PhotoSet[]
 ```
 
 ## Pattern D
