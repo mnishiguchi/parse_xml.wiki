@@ -8,5 +8,20 @@ File[]       # has id
 ## Pattern B
 
 ```
-Floorplan[] File[]
+Floorplan[]  
+Slideshow[]  
+PhotoSet[]
+```
+
+## Pattern C
+
+```
+Floorplan[] File[]  # Nested
+File[]              # May have other files
+```
+
+## Pattern D
+
+```
+No photo
 ```
