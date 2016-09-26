@@ -33,6 +33,21 @@ puts "path: #{path}"
 xml = File.read(path)
 ```
 
+#### Reading multiple files
+
+```rb
+def all_feed_xml_files
+  pattern   = File.join(Dir.pwd, "test", "fixtures", "files", "feed_*.xml")
+  filenames = Dir.glob(pattern)
+
+  [].tap do |xml_files|
+    filenames.each do |file|
+      xml_files << File.read(file)
+    end
+  end
+end
+```
+
 
 ## Write
 
