@@ -67,3 +67,10 @@ destination = "tmp.json"
 path = File.join(FILE_DIR, destination)
 File.write(path, info_json)
 ```
+
+```rb
+def save_to_file(data, destination) 
+  path = File.join(dir, destination)
+  File.write(path, data)
+end
+```
