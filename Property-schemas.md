@@ -1,169 +1,194 @@
 ## Ten example schamas
 
+#### A
+
 ```
-[
-    [0] [
-        [0] "/PhysicalProperty/Management[]"
-    ],
-    [1] [
-        [ 0] "/PhysicalProperty/Management[]",
-        [ 1] "/PhysicalProperty/Property[]/Identification/Address",
-        [ 2] "/PhysicalProperty/Property[]/Identification/Phone",
-        [ 3] "/PhysicalProperty/Property[]/Identification/Fax",
-        [ 4] "/PhysicalProperty/Property[]/Information/OfficeHour[]",
-        [ 5] "/PhysicalProperty/Property[]/Policy/Pet",
-        [ 6] "/PhysicalProperty/Property[]/Floorplan[]/Room[]",
-        [ 7] "/PhysicalProperty/Property[]/Floorplan[]/Deposit",
-        [ 8] "/PhysicalProperty/Property[]/Floorplan[]/Amenities",
-        [ 9] "/PhysicalProperty/Property[]/Amenities/Community",
-        [10] "/PhysicalProperty/Property[]/Amenities/Floorplan",
-        [11] "/PhysicalProperty/Property[]/Amenities/General[]",
-        [12] "/PhysicalProperty/Property[]/File[]",
-        [13] "/PhysicalProperty/Property[]/Policy/Pet[]",
-        [14] "/PhysicalProperty/Property[]/Amenities/General"
-    ],
-    [2] [
-        [ 0] "/PhysicalProperty/Property[]/Identification/Address",
-        [ 1] "/PhysicalProperty/Property[]/Identification/Fax",
-        [ 2] "/PhysicalProperty/Property[]/Information/OfficeHour[]",
-        [ 3] "/PhysicalProperty/Property[]/OnSiteContact/Phone",
-        [ 4] "/PhysicalProperty/Property[]/Policy/Pet[]",
-        [ 5] "/PhysicalProperty/Property[]/Floorplan[]/Room[]",
-        [ 6] "/PhysicalProperty/Property[]/Floorplan[]/Deposit",
-        [ 7] "/PhysicalProperty/Property[]/Floorplan[]/Amenities",
-        [ 8] "/PhysicalProperty/Property[]/Amenities/Community/General[]",
-        [ 9] "/PhysicalProperty/Property[]/Amenities/Floorplan/General[]",
-        [10] "/PhysicalProperty/Property[]/Utility",
-        [11] "/PhysicalProperty/Property[]/File[]",
-        [12] "/PhysicalProperty/Property[]/Identification/Phone",
-        [13] "/PhysicalProperty/Property[]/Amenities/Floorplan"
-    ],
-    [3] [
-        [0] "/PhysicalProperty/Management[]",
-        [1] "/PhysicalProperty/Property[]/Identification/General_ID",
-        [2] "/PhysicalProperty/Property[]/Floorplan[]/Room[]",
-        [3] "/PhysicalProperty/Property[]/Floorplan[]/Deposit",
-        [4] "/PhysicalProperty/Property[]/Floorplan[]/Amenities",
-        [5] "/PhysicalProperty/Property[]/Floorplan/Room[]",
-        [6] "/PhysicalProperty/Property[]/Floorplan/Amenities"
-    ],
-    [4] [
-        [0] "/PhysicalProperty/Property[]/PropertyID/Identification",
-        [1] "/PhysicalProperty/Property[]/PropertyID/Address",
-        [2] "/PhysicalProperty/Property[]/PropertyID/Phone",
-        [3] "/PhysicalProperty/Property[]/Information/OfficeHour[]",
-        [4] "/PhysicalProperty/Property[]/Feature[]",
-        [5] "/PhysicalProperty/Property[]/FeaturedButton[]",
-        [6] "/PhysicalProperty/Property[]/Slideshow",
-        [7] "/PhysicalProperty/Property[]/Floorplan[]",
-        [8] "/PhysicalProperty/Property[]/NearbyCommunity[]"
-    ],
-    [5] [
-        [ 0] "/PhysicalProperty/Property[]/Identification",
-        [ 1] "/PhysicalProperty/Property[]/PropertyID/Identification[]",
-        [ 2] "/PhysicalProperty/Property[]/PropertyID/Address",
-        [ 3] "/PhysicalProperty/Property[]/PropertyID/Phone",
-        [ 4] "/PhysicalProperty/Property[]/ILS_Identification",
-        [ 5] "/PhysicalProperty/Property[]/Information/OfficeHour[]",
-        [ 6] "/PhysicalProperty/Property[]/Information/Rents",
-        [ 7] "/PhysicalProperty/Property[]/Floorplan[]/Identification",
-        [ 8] "/PhysicalProperty/Property[]/Floorplan[]/Room[]",
-        [ 9] "/PhysicalProperty/Property[]/Floorplan[]/Deposit/Amount",
-        [10] "/PhysicalProperty/Property[]/Floorplan[]/File[]",
-        [11] "/PhysicalProperty/Property[]/File[]",
-        [12] "/PhysicalProperty/Property[]/Floorplan[]/File"
-    ],
-    [6] [
-        [ 0] "/PhysicalProperty/Management",
-        [ 1] "/PhysicalProperty/Property[]/Identification/General_ID",
-        [ 2] "/PhysicalProperty/Property[]/Identification/Address",
-        [ 3] "/PhysicalProperty/Property[]/Identification/Phone",
-        [ 4] "/PhysicalProperty/Property[]/Information/OfficeHour[]",
-        [ 5] "/PhysicalProperty/Property[]/Information/Parking[]",
-        [ 6] "/PhysicalProperty/Property[]/Accounting",
-        [ 7] "/PhysicalProperty/Property[]/Payment/RemitTo",
-        [ 8] "/PhysicalProperty/Property[]/Policy/Pet[]",
-        [ 9] "/PhysicalProperty/Property[]/Floorplan[]/Room[]",
-        [10] "/PhysicalProperty/Property[]/Floorplan[]/Deposit",
-        [11] "/PhysicalProperty/Property[]/Floorplan[]/Fee",
-        [12] "/PhysicalProperty/Property[]/Floorplan[]/Amenities",
-        [13] "/PhysicalProperty/Property[]/Amenities/Community",
-        [14] "/PhysicalProperty/Property[]/Amenities/Floorplan",
-        [15] "/PhysicalProperty/Property[]/Amenities/General[]",
-        [16] "/PhysicalProperty/Property[]/File[]",
-        [17] "/PhysicalProperty/Property[]/Information/Parking",
-        [18] "/PhysicalProperty/Property[]/Floorplan/Room[]",
-        [19] "/PhysicalProperty/Property[]/Floorplan/Deposit",
-        [20] "/PhysicalProperty/Property[]/Floorplan/Fee",
-        [21] "/PhysicalProperty/Property[]/Floorplan/Amenities",
-        [22] "/PhysicalProperty/Property[]/File",
-        [23] "/PhysicalProperty/Property[]/Information"
-    ],
-    [7] [
-        [ 0] "/PhysicalProperty/Management/Address",
-        [ 1] "/PhysicalProperty/Management/Phone",
-        [ 2] "/PhysicalProperty/Management/Fax",
-        [ 3] "/PhysicalProperty/Management/Contact/Phone",
-        [ 4] "/PhysicalProperty/Management/Contact/Fax",
-        [ 5] "/PhysicalProperty/Property[]/Identification/General_ID[]",
-        [ 6] "/PhysicalProperty/Property[]/Identification/Address",
-        [ 7] "/PhysicalProperty/Property[]/Identification/Phone",
-        [ 8] "/PhysicalProperty/Property[]/Identification/Fax",
-        [ 9] "/PhysicalProperty/Property[]/Information",
-        [10] "/PhysicalProperty/Property[]/OnSiteContact/Phone",
-        [11] "/PhysicalProperty/Property[]/OnSiteContact/Fax",
-        [12] "/PhysicalProperty/Property[]/Fee",
-        [13] "/PhysicalProperty/Property[]/Policy/Pet",
-        [14] "/PhysicalProperty/Property[]/Building",
-        [15] "/PhysicalProperty/Property[]/Floorplan[]/Room[]",
-        [16] "/PhysicalProperty/Property[]/Floorplan[]/Deposit",
-        [17] "/PhysicalProperty/Property[]/Floorplan[]/Amenities",
-        [18] "/PhysicalProperty/Property[]/Floorplan[]/Fee",
-        [19] "/PhysicalProperty/Property[]/Amenities/Community",
-        [20] "/PhysicalProperty/Property[]/Identification/General_ID",
-        [21] "/PhysicalProperty/Property[]/Identification/Phone[]",
-        [22] "/PhysicalProperty/Property[]/Building[]",
-        [23] "/PhysicalProperty/Property[]/Floorplan[]/Concession",
-        [24] "/PhysicalProperty/Property[]/Amenities",
-        [25] "/PhysicalProperty/Property[]/Concession"
-    ],
-    [8] [
-        [ 0] "/PhysicalProperty/Management[]",
-        [ 1] "/PhysicalProperty/Management[]/Address",
-        [ 2] "/PhysicalProperty/Property[]/Identification/General_ID",
-        [ 3] "/PhysicalProperty/Property[]/Identification/Address",
-        [ 4] "/PhysicalProperty/Property[]/Identification/Phone",
-        [ 5] "/PhysicalProperty/Property[]/Information/OfficeHour[]",
-        [ 6] "/PhysicalProperty/Property[]/Information/Parking[]",
-        [ 7] "/PhysicalProperty/Property[]/Information/Services",
-        [ 8] "/PhysicalProperty/Property[]/Policy/Pet[]",
-        [ 9] "/PhysicalProperty/Property[]/Floorplan[]/Room[]",
-        [10] "/PhysicalProperty/Property[]/Floorplan[]/Deposit",
-        [11] "/PhysicalProperty/Property[]/Floorplan[]/Amenities",
-        [12] "/PhysicalProperty/Property[]/Floorplan[]/AirCon",
-        [13] "/PhysicalProperty/Property[]/Floorplan[]/Fireplace",
-        [14] "/PhysicalProperty/Property[]/Floorplan[]/Heat",
-        [15] "/PhysicalProperty/Property[]/Floorplan[]/Range",
-        [16] "/PhysicalProperty/Property[]/Amenities/Community",
-        [17] "/PhysicalProperty/Property[]/Amenities/Floorplan",
-        [18] "/PhysicalProperty/Property[]/Utility",
-        [19] "/PhysicalProperty/Property[]/File[]",
-        [20] "/PhysicalProperty/Property[]/Information/Parking",
-        [21] "/PhysicalProperty/Property[]/Floorplan[]/Room",
-        [22] "/PhysicalProperty/Property[]/Policy/Pet",
-        [23] "/PhysicalProperty/Property[]/Amenities",
-        [24] "/PhysicalProperty/Property[]/Identification/Fax",
-        [25] "/PhysicalProperty/Property[]/Information/Services[]",
-        [26] "/PhysicalProperty/Property[]/Identification/Phone[]",
-        [27] "/PhysicalProperty/Property[]/Concession",
-        [28] "/PhysicalProperty/Property[]/Floorplan[]/Concession",
-        [29] "/PhysicalProperty/Property[]/Fee"
-    ],
-    [9] [
-        [0] "/PhysicalProperty/Property[]/Identification/Address",
-        [1] "/PhysicalProperty/Property[]/Identification/Phone",
-        [2] "/PhysicalProperty/Property[]/Floorplan[]/Room[]",
-        [3] "/PhysicalProperty/Property[]/Floorplan[]/Deposit"
-    ]
-]
+/PhysicalProperty/Management[]
+```
+
+#### B
+
+```
+/PhysicalProperty/Management[] 
+/PhysicalProperty/Property[]/Identification/Address 
+/PhysicalProperty/Property[]/Identification/Phone 
+/PhysicalProperty/Property[]/Identification/Fax 
+/PhysicalProperty/Property[]/Information/OfficeHour[] 
+/PhysicalProperty/Property[]/Policy/Pet 
+/PhysicalProperty/Property[]/Floorplan[]/Room[] 
+/PhysicalProperty/Property[]/Floorplan[]/Deposit 
+/PhysicalProperty/Property[]/Floorplan[]/Amenities 
+/PhysicalProperty/Property[]/Amenities/Community 
+/PhysicalProperty/Property[]/Amenities/Floorplan 
+/PhysicalProperty/Property[]/Amenities/General[] 
+/PhysicalProperty/Property[]/File[] 
+/PhysicalProperty/Property[]/Policy/Pet[] 
+/PhysicalProperty/Property[]/Amenities/General
+```
+
+#### C
+
+```
+/PhysicalProperty/Property[]/Identification/Address 
+/PhysicalProperty/Property[]/Identification/Fax 
+/PhysicalProperty/Property[]/Information/OfficeHour[] 
+/PhysicalProperty/Property[]/OnSiteContact/Phone 
+/PhysicalProperty/Property[]/Policy/Pet[] 
+/PhysicalProperty/Property[]/Floorplan[]/Room[] 
+/PhysicalProperty/Property[]/Floorplan[]/Deposit 
+/PhysicalProperty/Property[]/Floorplan[]/Amenities 
+/PhysicalProperty/Property[]/Amenities/Community/General[] 
+/PhysicalProperty/Property[]/Amenities/Floorplan/General[] 
+/PhysicalProperty/Property[]/Utility 
+/PhysicalProperty/Property[]/File[] 
+/PhysicalProperty/Property[]/Identification/Phone 
+/PhysicalProperty/Property[]/Amenities/Floorplan
+```
+
+#### D
+
+```
+/PhysicalProperty/Management[] 
+/PhysicalProperty/Property[]/Identification/General_ID 
+/PhysicalProperty/Property[]/Floorplan[]/Room[] 
+/PhysicalProperty/Property[]/Floorplan[]/Deposit 
+/PhysicalProperty/Property[]/Floorplan[]/Amenities 
+/PhysicalProperty/Property[]/Floorplan/Room[] 
+/PhysicalProperty/Property[]/Floorplan/Amenities
+```
+
+#### E
+
+```
+/PhysicalProperty/Property[]/PropertyID/Identification 
+/PhysicalProperty/Property[]/PropertyID/Address 
+/PhysicalProperty/Property[]/PropertyID/Phone 
+/PhysicalProperty/Property[]/Information/OfficeHour[] 
+/PhysicalProperty/Property[]/Feature[] 
+/PhysicalProperty/Property[]/FeaturedButton[] 
+/PhysicalProperty/Property[]/Slideshow 
+/PhysicalProperty/Property[]/Floorplan[] 
+/PhysicalProperty/Property[]/NearbyCommunity[]
+```
+
+#### F
+
+```
+/PhysicalProperty/Property[]/Identification 
+/PhysicalProperty/Property[]/PropertyID/Identification[] 
+/PhysicalProperty/Property[]/PropertyID/Address 
+/PhysicalProperty/Property[]/PropertyID/Phone 
+/PhysicalProperty/Property[]/ILS_Identification 
+/PhysicalProperty/Property[]/Information/OfficeHour[] 
+/PhysicalProperty/Property[]/Information/Rents 
+/PhysicalProperty/Property[]/Floorplan[]/Identification 
+/PhysicalProperty/Property[]/Floorplan[]/Room[] 
+/PhysicalProperty/Property[]/Floorplan[]/Deposit/Amount 
+/PhysicalProperty/Property[]/Floorplan[]/File[] 
+/PhysicalProperty/Property[]/File[] 
+/PhysicalProperty/Property[]/Floorplan[]/File
+```
+
+#### G
+
+```
+/PhysicalProperty/Management 
+/PhysicalProperty/Property[]/Identification/General_ID 
+/PhysicalProperty/Property[]/Identification/Address 
+/PhysicalProperty/Property[]/Identification/Phone 
+/PhysicalProperty/Property[]/Information/OfficeHour[] 
+/PhysicalProperty/Property[]/Information/Parking[] 
+/PhysicalProperty/Property[]/Accounting 
+/PhysicalProperty/Property[]/Payment/RemitTo 
+/PhysicalProperty/Property[]/Policy/Pet[] 
+/PhysicalProperty/Property[]/Floorplan[]/Room[] 
+/PhysicalProperty/Property[]/Floorplan[]/Deposit 
+/PhysicalProperty/Property[]/Floorplan[]/Fee 
+/PhysicalProperty/Property[]/Floorplan[]/Amenities 
+/PhysicalProperty/Property[]/Amenities/Community 
+/PhysicalProperty/Property[]/Amenities/Floorplan 
+/PhysicalProperty/Property[]/Amenities/General[] 
+/PhysicalProperty/Property[]/File[] 
+/PhysicalProperty/Property[]/Information/Parking 
+/PhysicalProperty/Property[]/Floorplan/Room[] 
+/PhysicalProperty/Property[]/Floorplan/Deposit 
+/PhysicalProperty/Property[]/Floorplan/Fee 
+/PhysicalProperty/Property[]/Floorplan/Amenities 
+/PhysicalProperty/Property[]/File 
+/PhysicalProperty/Property[]/Information
+```
+
+#### H
+
+```
+/PhysicalProperty/Management/Address 
+/PhysicalProperty/Management/Phone 
+/PhysicalProperty/Management/Fax 
+/PhysicalProperty/Management/Contact/Phone 
+/PhysicalProperty/Management/Contact/Fax 
+/PhysicalProperty/Property[]/Identification/General_ID[] 
+/PhysicalProperty/Property[]/Identification/Address 
+/PhysicalProperty/Property[]/Identification/Phone 
+/PhysicalProperty/Property[]/Identification/Fax 
+/PhysicalProperty/Property[]/Information 
+/PhysicalProperty/Property[]/OnSiteContact/Phone 
+/PhysicalProperty/Property[]/OnSiteContact/Fax 
+/PhysicalProperty/Property[]/Fee 
+/PhysicalProperty/Property[]/Policy/Pet 
+/PhysicalProperty/Property[]/Building 
+/PhysicalProperty/Property[]/Floorplan[]/Room[] 
+/PhysicalProperty/Property[]/Floorplan[]/Deposit 
+/PhysicalProperty/Property[]/Floorplan[]/Amenities 
+/PhysicalProperty/Property[]/Floorplan[]/Fee 
+/PhysicalProperty/Property[]/Amenities/Community 
+/PhysicalProperty/Property[]/Identification/General_ID 
+/PhysicalProperty/Property[]/Identification/Phone[] 
+/PhysicalProperty/Property[]/Building[] 
+/PhysicalProperty/Property[]/Floorplan[]/Concession 
+/PhysicalProperty/Property[]/Amenities 
+/PhysicalProperty/Property[]/Concession
+```
+
+#### I
+
+```
+/PhysicalProperty/Management[] 
+/PhysicalProperty/Management[]/Address 
+/PhysicalProperty/Property[]/Identification/General_ID 
+/PhysicalProperty/Property[]/Identification/Address 
+/PhysicalProperty/Property[]/Identification/Phone 
+/PhysicalProperty/Property[]/Information/OfficeHour[] 
+/PhysicalProperty/Property[]/Information/Parking[] 
+/PhysicalProperty/Property[]/Information/Services 
+/PhysicalProperty/Property[]/Policy/Pet[] 
+/PhysicalProperty/Property[]/Floorplan[]/Room[] 
+/PhysicalProperty/Property[]/Floorplan[]/Deposit 
+/PhysicalProperty/Property[]/Floorplan[]/Amenities 
+/PhysicalProperty/Property[]/Floorplan[]/AirCon 
+/PhysicalProperty/Property[]/Floorplan[]/Fireplace 
+/PhysicalProperty/Property[]/Floorplan[]/Heat 
+/PhysicalProperty/Property[]/Floorplan[]/Range 
+/PhysicalProperty/Property[]/Amenities/Community 
+/PhysicalProperty/Property[]/Amenities/Floorplan 
+/PhysicalProperty/Property[]/Utility 
+/PhysicalProperty/Property[]/File[] 
+/PhysicalProperty/Property[]/Information/Parking 
+/PhysicalProperty/Property[]/Floorplan[]/Room 
+/PhysicalProperty/Property[]/Policy/Pet 
+/PhysicalProperty/Property[]/Amenities 
+/PhysicalProperty/Property[]/Identification/Fax 
+/PhysicalProperty/Property[]/Information/Services[] 
+/PhysicalProperty/Property[]/Identification/Phone[] 
+/PhysicalProperty/Property[]/Concession 
+/PhysicalProperty/Property[]/Floorplan[]/Concession 
+/PhysicalProperty/Property[]/Fee
+```
+
+#### J
+
+```
+/PhysicalProperty/Property[]/Identification/Address 
+/PhysicalProperty/Property[]/Identification/Phone 
+/PhysicalProperty/Property[]/Floorplan[]/Room[] 
+/PhysicalProperty/Property[]/Floorplan[]/Deposit
 ```
