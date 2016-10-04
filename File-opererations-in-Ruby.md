@@ -48,6 +48,18 @@ def all_feed_xml_files
 end
 ```
 
+#### Reading JSON
+
+- [Stackoverflow: Unable to parse JSON because of invisible characters](http://stackoverflow.com/a/26399045/3837223)
+
+```rb
+  let(:properties) do
+    data = File.read("#{Rails.root}/test/fixtures/files/feed_b_property.json")
+    # http://stackoverflow.com/a/26399045/3837223
+    JSON.parse(data.encode("ASCII",{:undef=>:replace,:replace=>""}))
+  end
+```
+
 
 ## Write
 
